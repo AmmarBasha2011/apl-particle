@@ -1,0 +1,20 @@
+{
+  "name": "particle",
+  "package": "particle",
+  "version": "1.0.0",
+  "title": "مكتبة particle — مكتبة particle للغة APL للغة APL",
+  "description": "مكتبة particle للغة APL. كلمات عربية للغة APL تلف حزمة particle.",
+  "entry": "particle_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "particle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "particle"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-particle"
+}
