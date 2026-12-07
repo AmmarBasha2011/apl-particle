@@ -2,7 +2,7 @@
   "name": "particle",
   "package": "particle",
   "version": "1.0.0",
-  "title": "مكتبة particle — مكتبة particle للغة APL للغة APL",
+  "title": "مكتبة particle للغة APL",
   "description": "مكتبة particle للغة APL. كلمات عربية للغة APL تلف حزمة particle.",
   "entry": "particle_funcs.py",
   "license": "PSF-2.0",
